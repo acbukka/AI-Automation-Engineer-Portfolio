@@ -8,7 +8,7 @@
  
 | Направление | Инструменты |
 |---|---|
-| Автоматизация | n8n, AI-агенты, MCP, вебхуки, REST API |
+| Автоматизация | Zapier/n8n, AI-агенты, MCP, вебхуки, REST API |
 | Сервисы | Bitrix24/AmoCRM, Telegram, Slack, Coda, GHL, Calendly, SendPulse и др. |
 | Разработка | JavaScript, Vue, Git; Python и SQL |
 | Английский | B1 |

@@ -9,8 +9,8 @@
 | Направление | Инструменты |
 |---|---|
 | Автоматизация | n8n, AI-агенты, MCP, вебхуки, REST API |
-| Сервисы | Bitrix24, Telegram, Slack, Coda, GHL, Calendly, SendPulse |
-| Разработка | JavaScript, Vue, Git; Python и SQL (базовый уровень) |
+| Сервисы | Bitrix24/AmoCRM, Telegram, Slack, Coda, GHL, Calendly, SendPulse и др. |
+| Разработка | JavaScript, Vue, Git; Python и SQL |
 | Английский | B1 |
  
 ---
